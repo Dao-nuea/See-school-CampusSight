@@ -1,0 +1,37 @@
+[
+  {
+    "name": "图书馆",
+    "category": "building",
+    "description": "学校图书馆，提供阅览、借阅和无障碍阅读服务。",
+    "accessible_note": "一层东侧设有无障碍坡道和自动门，馆内设电梯；服务台可协助查找书籍和使用自助设备。",
+    "location_hint": "校园中轴线北侧"
+  },
+  {
+    "name": "教学楼",
+    "category": "building",
+    "description": "公共教学楼，包含教室和公共机房。",
+    "accessible_note": "A 座一层设无障碍入口和电梯，可到达各楼层教室；电梯入口位于大厅西侧。",
+    "location_hint": "图书馆东侧，沿主路直行约 200 米"
+  },
+  {
+    "name": "食堂",
+    "category": "service",
+    "description": "学生食堂，分为上下两层。",
+    "accessible_note": "一层南门有无障碍坡道；一层取餐区有工作人员可协助。",
+    "location_hint": "学生宿舍区西侧"
+  },
+  {
+    "name": "无障碍服务中心",
+    "category": "service",
+    "description": "提供无障碍设备借用、陪同协助和校园无障碍信息咨询。",
+    "accessible_note": "入口有无障碍坡道，接待台提供大字版校园地图，可预约志愿者协助。",
+    "location_hint": "行政楼一层大厅"
+  },
+  {
+    "name": "校门",
+    "category": "entrance",
+    "description": "学校主校门，靠近公交站。",
+    "accessible_note": "校门东侧有平缓入口；车辆入口请走机动车道。",
+    "location_hint": "校园南侧主入口"
+  }
+]
