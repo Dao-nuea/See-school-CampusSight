@@ -1,0 +1,23 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+*.log
+
+# Secrets and local runtime data
+.env
+data/app.db
+data/*.db
+data/*.sqlite*
+tests/test_app.db
+tests/test_uploads/
+uploads/*
+!uploads/.gitkeep
+
+# Local tooling
+.vscode/
+.idea/
