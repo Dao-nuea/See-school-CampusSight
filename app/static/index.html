@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="看见校园 CampusSight：面向视障学生的校园识物读字助手">
+  <title>看见校园 CampusSight</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#chat-log">跳到对话</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <h1>看见校园 <span>CampusSight</span></h1>
+      <p>面向视障学生的校园识物读字助手</p>
+    </div>
+    <div class="top-controls" aria-label="显示与朗读设置">
+      <label class="check-label">
+        <input type="checkbox" id="auto-read-toggle" checked>
+        <span>自动朗读</span>
+      </label>
+      <label class="rate-label" for="rate-slider">语速 <span id="rate-value">1.0</span></label>
+      <input type="range" id="rate-slider" min="0.8" max="1.5" step="0.1" value="1" aria-label="朗读语速">
+      <button type="button" id="replay-btn" class="small-button">重播</button>
+      <button type="button" id="stop-btn" class="small-button">停止朗读</button>
+      <button type="button" id="contrast-toggle" class="small-button toggle-button" aria-pressed="false">高对比度</button>
+      <button type="button" id="large-text-toggle" class="small-button toggle-button" aria-pressed="false">大字体</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="会话列表">
+      <button type="button" id="new-session-btn" class="primary big-button">＋ 新对话</button>
+      <h2 class="sidebar-title">历史会话</h2>
+      <ul id="session-list" class="session-list"></ul>
+    </aside>
+
+    <main class="chat-panel">
+      <div id="boundary-note" class="boundary-note">
+        辅助工具：不替代盲杖、导盲犬或现场工作人员；药品只读标签原文，路线为非实时导航。
+      </div>
+
+      <section id="chat-log" class="chat-log" role="log" aria-live="off" aria-label="对话内容" tabindex="0"></section>
+      <div id="tool-status" class="tool-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+      <form id="composer" class="composer">
+        <div id="image-preview" class="image-preview hidden" aria-live="polite"></div>
+        <div class="composer-row">
+          <textarea id="message-input" rows="2" maxlength="2000"
+                    placeholder="输入你的问题，或点击下方“语音提问”……"
+                    aria-label="输入消息"></textarea>
+          <button type="submit" id="send-btn" class="primary send-button">发送</button>
+        </div>
+        <div class="composer-actions">
+          <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
+          <input type="file" id="file-input" accept="image/*" hidden>
+          <button type="button" id="camera-btn" class="small-button">拍照</button>
+          <button type="button" id="choose-image-btn" class="small-button">选图</button>
+          <button type="button" id="voice-btn" class="small-button voice-button" aria-pressed="false">语音提问</button>
+          <button type="button" id="clear-input-btn" class="small-button">清空</button>
+          <span id="voice-hint" class="hint" aria-live="polite"></span>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <footer class="footer">
+    提示：回答来自模型，可能出错；遇到紧急情况请联系现场工作人员。
+  </footer>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
