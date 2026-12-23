@@ -179,3 +179,9 @@ campus-sight/
 - [规格说明书](docs/01_规格说明书.docx)
 - [技术设计文档](docs/02_技术设计文档.docx)
 - [任务清单](docs/03_任务清单.docx)
+
+## 答辩与演示材料
+
+- [答辩 PPT](docs/04_答辩PPT.pptx)（共 13 页，含演讲者备注）
+- [答辩 PPT 的 PDF 预览](docs/04_答辩PPT.pdf)
+- [2 分钟演示讲稿与逐页讲稿](docs/05_演示讲稿.md)
