@@ -4,6 +4,12 @@
 
 本项目是《智能体开发技术（Python + FastAPI 版）》期末项目，按 `docs/` 中的 SDD 三件套实现。
 
+## 项目组与仓库
+
+- **谢肖**：后端 / 智能体（FastAPI、数据层、会话与图片 API、LLM 客户端、Agent 工具编排、RAG、SSE、后端测试）
+- **杨咏欣**：前端 / 交互（页面样式、语音输入、TTS 朗读、图片上传与预览、无障碍设置、演示与录屏、PPT）
+- GitHub 仓库：<https://github.com/Dao-nuea/See-school-CampusSight>
+
 ## 已实现功能
 
 - 文字提问、SSE 流式回答
